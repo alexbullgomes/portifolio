@@ -662,10 +662,10 @@ def render_llms(posts):
     lines = [
         "# %s" % SITE_NAME,
         "",
-        "> Creative director and media producer in Vista, California. Ten years of "
-        "branding, photography, video production and UX, plus a B.A. in Theology "
-        "(Rochester University, 2026). Makes cinematic Bible-story short films for "
-        "the YouTube channel Living Devotional.",
+        "> Ministry Communications & Christian Education Specialist in Vista, "
+        "California, completing a Bachelor of Theology at Rochester University "
+        "(2026). 10+ years of video, design and digital media. Makes cinematic "
+        "Bible-story short films for the YouTube channel Living Devotional.",
         "",
         "## About",
         "",
