@@ -267,7 +267,7 @@ def person_node():
         "@id": AUTHOR_URL,
         "name": AUTHOR_NAME,
         "url": DOMAIN + "/",
-        "jobTitle": "Creative Director & Media Producer",
+        "jobTitle": "Ministry Communications & Christian Media Specialist",
         "sameAs": AUTHOR_SAME_AS,
     }
 
@@ -695,12 +695,11 @@ def homepage_section(posts):
 <section id="devotional">
   <div class="wrap">
     <div class="section-head">
-      <span class="eyebrow">Living Devotional &middot; YouTube</span>
-      <h2>Cinematic Bible stories, made weekly.</h2>
-      <p style="max-width:58ch; opacity:0.82; margin-top:14px;">A personal project where I
-      direct short films out of the parts of Scripture people actually live inside &mdash;
-      waiting, being forgotten, doing the right thing and losing anyway. Every episode gets a
-      written companion, and I document exactly how each one is made.</p>
+      <span class="eyebrow">Living Devotional &middot; Episodes</span>
+      <h2>Watch an episode, then read the companion.</h2>
+      <p style="max-width:58ch; opacity:0.82; margin-top:14px;">Every long-form episode has a
+      written companion on the blog that goes back to the passage itself and its historical
+      context, so the film points to the text rather than replacing it.</p>
       <div style="display:flex; gap:12px; margin-top:22px; flex-wrap:wrap;">
         <a class="btn" href="/blog/">Read the episodes</a>
         <a class="btn btn-outline" href="%s" target="_blank" rel="noopener">Watch on YouTube</a>
