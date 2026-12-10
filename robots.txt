@@ -1,4 +1,4 @@
-# https://portfolio.agcreationmkt.cloud
+# https://www.alexrgomes.com
 
 User-agent: *
 Allow: /
@@ -23,4 +23,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://portfolio.agcreationmkt.cloud/sitemap.xml
+Sitemap: https://www.alexrgomes.com/sitemap.xml

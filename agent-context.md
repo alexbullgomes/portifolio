@@ -1,6 +1,6 @@
 # Agent Context — Alex Gomes, Ministry Communications & Christian Education Specialist
 
-> Business context for the AI assistant in the chat widget on https://portfolio.agcreationmkt.cloud
+> Business context for the AI assistant in the chat widget on https://www.alexrgomes.com
 > Sources: the portfolio site (`index.html`) and Alex's resume. Every fact here is verified against those two sources. If something isn't in this file, the agent doesn't know it.
 
 ---
@@ -251,8 +251,8 @@ Email alexgomes.production@gmail.com or call (949) 685-8380. Or leave your name 
 - **Email:** alexgomes.production@gmail.com
 - **Phone:** (949) 685-8380
 - **LinkedIn:** linkedin.com/in/alexrodriguesgomes
-- **Portfolio:** https://portfolio.agcreationmkt.cloud
-- **Blog (Living Devotional):** https://portfolio.agcreationmkt.cloud/blog/
+- **Portfolio:** https://www.alexrgomes.com
+- **Blog (Living Devotional):** https://www.alexrgomes.com/blog/
 - **YouTube:** https://www.youtube.com/@living-devotional
 - **Location:** Vista, California
 

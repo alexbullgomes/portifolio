@@ -38,7 +38,7 @@ from datetime import datetime, timezone
 # --------------------------------------------------------------------------
 # Site constants — change DOMAIN here and every canonical/OG/sitemap URL follows
 # --------------------------------------------------------------------------
-DOMAIN = "https://portfolio.agcreationmkt.cloud"
+DOMAIN = "https://www.alexrgomes.com"
 SITE_NAME = "Alex Rodrigues Gomes"
 BLOG_NAME = "Living Devotional"
 AUTHOR_NAME = "Alex Rodrigues Gomes"

@@ -16,7 +16,7 @@ Two parts:
 
 The generator is an authoring convenience, not a deploy requirement: everything it emits is static HTML that opens fine over `file://`. Nothing is compiled at serve time.
 
-Live domain: `https://portfolio.agcreationmkt.cloud` (set as `DOMAIN` at the top of `tools/build_blog.py` — canonical, Open Graph and sitemap URLs all derive from it).
+Live domain: `https://www.alexrgomes.com` (set as `DOMAIN` at the top of `tools/build_blog.py` — canonical, Open Graph and sitemap URLs all derive from it).
 
 ## Development
 
